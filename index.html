@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Search Pro</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🔍 Image Search Pro</h1>
+
+    <!-- 🔍 Search -->
+    <form class="search-box">
+      <input type="text" id="search-input" placeholder="Search high-quality images..." />
+      <button id="search-button">Search</button>
+    </form>
+
+    <!-- 💡 Suggestions -->
+    <div class="suggestions">
+      <span>Nature</span>
+      <span>Cars</span>
+      <span>Technology</span>
+      <span>Animals</span>
+      <span>Travel</span>
+      <span>Food</span>
+    </div>
+
+    <!-- 🏷 Categories -->
+    <div class="categories">
+      <button data-cat="nature">Nature</button>
+      <button data-cat="fashion">Fashion</button>
+      <button data-cat="wallpapers">Wallpapers</button>
+      <button data-cat="architecture">Architecture</button>
+      <button data-cat="business">Business</button>
+    </div>
+
+    <!-- ⏳ Loader -->
+    <div class="loader" id="loader"></div>
+
+    <!-- 🖼 Results -->
+    <div class="search-results"></div>
+
+    <!-- ✨ Load More -->
+    <button id="show-more-button">⬇ Load More Images</button>
+
+  </div>
+
+  <!-- 🖼 Image Modal -->
+  <div id="image-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+    <a id="download-btn" download>Download Image</a>
+  </div>
+
+  <script src="logic.js"></script>
+
+</body>
+</html>
